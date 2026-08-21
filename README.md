@@ -27,36 +27,36 @@
 
 ## 🖼️ 示例作品
 
-七张实测样例，竖向 / 横向 / 方形三种比例。每张为「原片 → 水彩插画 → 成品」三联对照。
+七张实测样例，竖向 / 横向 / 方形三种比例。每张为「原片 → 成品」对照。
 
 ### 竖向（3 张）
 
-| 原片 | 水彩插画 | 成品 |
-|---|---|---|
-| <img src="assets/examples/07_ferry_sea_view/photo.jpg" width="200"/> | <img src="assets/examples/07_ferry_sea_view/intermediate.jpg" width="200"/> | <img src="assets/examples/07_ferry_sea_view/final.jpg" width="200"/> |
-| 渡轮望海 · 人间有味是清欢 | | |
-| <img src="assets/examples/08_mountain_city_lights/photo.jpg" width="200"/> | <img src="assets/examples/08_mountain_city_lights/intermediate.jpg" width="200"/> | <img src="assets/examples/08_mountain_city_lights/final.jpg" width="200"/> |
-| 山城灯火 · 青山依旧在 | | |
-| <img src="assets/examples/09_valley_sunlight/photo.jpg" width="200"/> | <img src="assets/examples/09_valley_sunlight/intermediate.jpg" width="200"/> | <img src="assets/examples/09_valley_sunlight/final.jpg" width="200"/> |
-| 幽谷沐晖 · 空山新雨后 | | |
+| 原片 | 成品 |
+|---|---|
+| <img src="assets/examples/07_ferry_sea_view/photo.jpg" width="260"/> | <img src="assets/examples/07_ferry_sea_view/final.jpg" width="260"/> |
+| 渡轮望海 · 人间有味是清欢 | |
+| <img src="assets/examples/08_mountain_city_lights/photo.jpg" width="260"/> | <img src="assets/examples/08_mountain_city_lights/final.jpg" width="260"/> |
+| 山城灯火 · 青山依旧在 | |
+| <img src="assets/examples/09_valley_sunlight/photo.jpg" width="260"/> | <img src="assets/examples/09_valley_sunlight/final.jpg" width="260"/> |
+| 幽谷沐晖 · 空山新雨后 | |
 
 ### 横向（2 张）
 
-| 原片 | 水彩插画 | 成品 |
-|---|---|---|
-| <img src="assets/examples/10_terraced_field/photo.jpg" width="250"/> | <img src="assets/examples/10_terraced_field/intermediate.jpg" width="250"/> | <img src="assets/examples/10_terraced_field/final.jpg" width="250"/> |
-| 梯田倩影 · 稻花香里说丰年 | | |
-| <img src="assets/examples/11_dusk_mountain_sea/photo.jpg" width="250"/> | <img src="assets/examples/11_dusk_mountain_sea/intermediate.jpg" width="250"/> | <img src="assets/examples/11_dusk_mountain_sea/final.jpg" width="250"/> |
-| 暮山云海 · 山色有无中 | | |
+| 原片 | 成品 |
+|---|---|
+| <img src="assets/examples/10_terraced_field/photo.jpg" width="320"/> | <img src="assets/examples/10_terraced_field/final.jpg" width="320"/> |
+| 梯田倩影 · 稻花香里说丰年 | |
+| <img src="assets/examples/11_dusk_mountain_sea/photo.jpg" width="320"/> | <img src="assets/examples/11_dusk_mountain_sea/final.jpg" width="320"/> |
+| 暮山云海 · 山色有无中 | |
 
 ### 方形（2 张）
 
-| 原片 | 水彩插画 | 成品 |
-|---|---|---|
-| <img src="assets/examples/12_summit_companions/photo.jpg" width="200"/> | <img src="assets/examples/12_summit_companions/intermediate.jpg" width="200"/> | <img src="assets/examples/12_summit_companions/final.jpg" width="200"/> |
-| 山巅同坐 · 海内存知己，天涯若比邻 | | |
-| <img src="assets/examples/13_lawn_childhood/photo.jpg" width="200"/> | <img src="assets/examples/13_lawn_childhood/intermediate.jpg" width="200"/> | <img src="assets/examples/13_lawn_childhood/final.jpg" width="200"/> |
-| 绿茵童趣 · 儿童散学归来早 | | |
+| 原片 | 成品 |
+|---|---|
+| <img src="assets/examples/12_summit_companions/photo.jpg" width="260"/> | <img src="assets/examples/12_summit_companions/final.jpg" width="260"/> |
+| 山巅同坐 · 海内存知己，天涯若比邻 | |
+| <img src="assets/examples/13_lawn_childhood/photo.jpg" width="260"/> | <img src="assets/examples/13_lawn_childhood/final.jpg" width="260"/> |
+| 绿茵童趣 · 儿童散学归来早 | |
 
 ## 📋 目录
 
@@ -150,7 +150,7 @@ photo-watercolor-poetry/
 └── assets/
     ├── fonts/                   # 沐瑶软笔手写体（授权见 FONT-LICENSE.md）
     └── examples/                # 七张实测样例（07~13，竖向3/横向2/方形2）
-                                 #   各含「原片 → 水彩插画 → 成品」三联对照
+                                 #   README 展示「原片 → 成品」对照，文件夹内另存过程图
 ```
 
 ## 📄 许可证
